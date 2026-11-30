@@ -1,5 +1,13 @@
 # protoflight
 Protoflight is a passive-modular rocket that have different parts to distribute the forces and the mass changing the order of the modules
+This is a project I initially made for a rocketry event in my country, but then I became interested in the subject and improved it.
+
+this is the motor that i use (the event give the same motor to all the participants)
+<img width="282" height="382" alt="image" src="https://github.com/user-attachments/assets/a49c7252-ca46-43c0-858a-49f11f814d78" />
+
+the altimeter that I use
+
+<img width="587" height="314" alt="image" src="https://github.com/user-attachments/assets/a6ec5736-3880-4b88-b675-9076ff724ad9" />
 
 <img width="260" height="854" alt="image" src="https://github.com/user-attachments/assets/be73df70-330c-4d8e-b46d-42a64e3c423c" />
 
